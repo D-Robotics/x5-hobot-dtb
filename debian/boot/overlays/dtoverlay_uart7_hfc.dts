@@ -1,0 +1,19 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+	fragment@0 {
+		target-path = "/soc/a55_apb0/serial@341b0000";
+		__overlay__ {
+			status = "disabled";
+		};
+	};
+
+	fragment@1 {
+		target-path = "/soc/a55_apb0/serial@34060000";
+		__overlay__ {
+			status = "okay";
+			pinctrl-0 = <&pinctrl_uart7 &pinctrl_uart7_hfc>;
+		};
+	};
+};
